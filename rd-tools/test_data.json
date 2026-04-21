@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Fernanda Santos",
+        "email": "fernanda.santos765@example.com",
+        "role": "ADMIN",
+        "created_at": "2026-04-20 18:00:57"
+    },
+    {
+        "id": 2,
+        "name": "Daniela Silva",
+        "email": "daniela.silva360@example.com",
+        "role": "ADMIN",
+        "created_at": "2026-04-20 18:00:57"
+    },
+    {
+        "id": 3,
+        "name": "Carlos Pereira",
+        "email": "carlos.pereira781@example.com",
+        "role": "ADMIN",
+        "created_at": "2026-04-20 18:00:57"
+    },
+    {
+        "id": 4,
+        "name": "Ana Silva",
+        "email": "ana.silva522@example.com",
+        "role": "ADMIN",
+        "created_at": "2026-04-20 18:00:57"
+    },
+    {
+        "id": 5,
+        "name": "Bruno Oliveira",
+        "email": "bruno.oliveira730@example.com",
+        "role": "USER",
+        "created_at": "2026-04-20 18:00:57"
+    }
+]

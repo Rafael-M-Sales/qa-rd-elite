@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  # Simulação de Web App para ser testado
+  sdet-sample-app:
+    image: nginx:alpine
+    ports:
+      - "8081:80"
+    networks:
+      - qanet
+
+  # Simulação de Banco de Dados para a Massa de Dados (D)
+  sdet-db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: sdet_admin
+      POSTGRES_PASSWORD: secret_pass
+      POSTGRES_DB: qa_innovation_db
+    ports:
+      - "5432:5432"
+    networks:
+      - qanet
+
+  # Container de Repositório de Relatórios (R)
+  allure-server:
+    image: frankescobar/allure-docker-service
+    ports:
+      - "5050:5050"
+    environment:
+      CHECK_RESULTS_EVERY_SECONDS: 10
+    networks:
+      - qanet
+
+networks:
+  qanet:
+    driver: bridge
